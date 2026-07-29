@@ -10,7 +10,7 @@ It combines both PyQt6 and OpenGL to show the balls and allow users to interact 
 
 You should see something like this:
 
-![Expected display upon running the program](image.png)
+![Expected display upon running the program](example.png)
 
 # TODO
 - Include graphs showing energy and forces trend

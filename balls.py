@@ -75,3 +75,4 @@ class Ball:
             glVertex2d(screen_x, screen_y)
 
         glEnd()
+        
